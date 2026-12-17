@@ -11,6 +11,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/tushar-bhise-5378b521a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://tusharbhise.in/"><img src="https://img.shields.io/badge/Portfolio-tusharbhise.in-F9322C?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="mailto:tusharbhise908@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <img src="https://komarev.com/ghpvc/?username=tbhise&style=for-the-badge&color=c0392b&label=Profile+Views" />
 </p>
@@ -27,6 +28,7 @@ Outside work, I like building tools that automate repetitive work, especially wi
 - 🔧 **Focus:** Backend architecture, APIs, database design and performance (MySQL, PostgreSQL, Redis)
 - 🤖 **Interests:** AI-powered automation, voice interfaces and productivity tools
 - 🌱 **Currently levelling up:** Node.js and React
+- 🌐 **Portfolio:** [tusharbhise.in](https://tusharbhise.in/)
 - 📍 **Location:** India
 - 🤝 **Open to:** Freelance work, collaborations and interesting Laravel projects
 
@@ -97,6 +99,7 @@ Over 4.5+ years I've built and maintained **multiple Laravel applications** for 
 ---
 
 <p align="center">
+  🌐 See more of my work at <a href="https://tusharbhise.in/">tusharbhise.in</a><br/>
   📫 Reach me at <a href="mailto:tusharbhise908@gmail.com">tusharbhise908@gmail.com</a> or on <a href="https://www.linkedin.com/in/tushar-bhise-5378b521a">LinkedIn</a><br/>
   ⭐ Thanks for visiting! Feel free to star a repo or reach out for collaboration.
 </p>
