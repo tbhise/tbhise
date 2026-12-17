@@ -1,6 +1,6 @@
 <!-- Header banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:f9322c,50:c0392b,100:2c3e50&height=190&section=header&text=Hi%2C%20I'm%20Tushar%20Bhise%20👋&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Laravel%20Developer%20%7C%204.5%2B%20Years%20Experience&descAlignY=60&descSize=17" alt="header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:f9322c,50:c0392b,100:2c3e50&height=190&section=header&text=Hi%2C%20I'm%20Tushar%20Bhise%20👋&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%204.5%2B%20Years%20Experience&descAlignY=60&descSize=17" alt="header" />
 </p>
 
 <p align="center">
@@ -51,6 +51,7 @@ Outside work, I like building tools that automate repetitive work, especially wi
   <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
   <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
   <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" />
+  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" />
   <img src="https://img.shields.io/badge/RAG-0F766E?style=for-the-badge&logoColor=white" />
   <img src="https://img.shields.io/badge/pgvector-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
 </p>
