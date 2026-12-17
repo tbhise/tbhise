@@ -4,12 +4,6 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/tbhise">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=F9322C&center=true&vCenter=true&width=650&lines=Laravel+%26+PHP+Developer;4.5%2B+years+building+web+applications;Automating+things+with+AI+%26+Google+APIs;Builder+of+LinkPilot+%26+a+voice+desktop+assistant" alt="Typing SVG" />
-  </a>
-</p>
-
-<p align="center">
   <a href="https://www.linkedin.com/in/tushar-bhise-5378b521a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://tusharbhise.in/"><img src="https://img.shields.io/badge/Portfolio-tusharbhise.in-F9322C?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="mailto:tusharbhise908@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
@@ -27,7 +21,7 @@ Outside work, I like building tools that automate repetitive work, especially wi
 - 💼 **Experience:** 4.5+ years in PHP and Laravel development
 - 🔧 **Focus:** Backend architecture, APIs, database design and performance (MySQL, PostgreSQL, Redis)
 - 🤖 **Interests:** AI-powered automation, voice interfaces and productivity tools
-- 🌱 **Currently levelling up:** Node.js and React
+- 🌱 **Currently levelling up:** Node.js, RAG and LLM integrations
 - 🌐 **Portfolio:** [tusharbhise.in](https://tusharbhise.in/)
 - 📍 **Location:** India
 - 🤝 **Open to:** Freelance work, collaborations and interesting Laravel projects
@@ -43,7 +37,7 @@ Outside work, I like building tools that automate repetitive work, especially wi
 
 **Frontend**
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,jquery" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,tailwind,jquery" />
 </p>
 
 **Databases & Caching**
@@ -51,16 +45,25 @@ Outside work, I like building tools that automate repetitive work, especially wi
   <img src="https://skillicons.dev/icons?i=mysql,postgres,redis" />
 </p>
 
-**APIs, AI & Tools**
+**AI & LLMs**
 <p>
-  <img src="https://skillicons.dev/icons?i=gcp,git,github,vscode,postman,linux" />
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" />
+  <img src="https://img.shields.io/badge/RAG-0F766E?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/pgvector-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
+</p>
+
+**Tools**
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,postman" />
 </p>
 
 <p>
   <img src="https://img.shields.io/badge/AJAX-0769AD?style=flat-square&logo=jquery&logoColor=white" />
   <img src="https://img.shields.io/badge/REST%20APIs-FF6C37?style=flat-square&logo=postman&logoColor=white" />
   <img src="https://img.shields.io/badge/Google%20APIs-4285F4?style=flat-square&logo=google&logoColor=white" />
-  <img src="https://img.shields.io/badge/AI%20Tools-412991?style=flat-square&logo=openai&logoColor=white" />
   <img src="https://img.shields.io/badge/LinkedIn%20API-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
 </p>
 
