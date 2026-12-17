@@ -94,18 +94,6 @@ Over 4.5+ years I've built and maintained **multiple Laravel applications** for 
   <img src="https://streak-stats.demolab.com?user=tbhise&theme=radical&hide_border=true" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tbhise&theme=redical&hide_border=true&area=true" width="95%" />
-</p>
-
----
-
-## 🏆 Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=tbhise&theme=radical&no-frame=true&no-bg=true&margin-w=6&row=1" />
-</p>
-
 ---
 
 <p align="center">
